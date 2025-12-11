@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="hu">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>József Nyircsák — Edző</title>
+  <meta name="description" content="Személyi edző, sportedzés, online edzéstervek - Kapcsolat: info@sajatemail.hu" />
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1>József Nyircsák</h1>
+      <p class="tagline">Személyi edző • Erőnlét • Versenyfelkészítés</p>
+      <nav>
+        <a href="#rolam">Rólam</a>
+        <a href="#szolgaltatasok">Szolgáltatások</a>
+        <a href="#portfoli">Portfólió</a>
+        <a href="#kapcsolat">Kapcsolat</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="rolam" class="card">
+      <h2>Rólam</h2>
+      <p>Én vagyok József, több éves tapasztalattal rendelkező személyi edző és versenyzői felkészítő. Segítek ügyfeleimnek formát építeni, erőt növelni és felkészülni versenyekre.</p>
+    </section>
+
+    <section id="szolgaltatasok" class="card">
+      <h2>Szolgáltatások</h2>
+      <ul>
+        <li>Személyi edzés (teremben)</li>
+        <li>Online edzésterv készítés</li>
+        <li>Versenyfelkészítés (IFBB / NPC)</li>
+        <li>Étrendtervezés és konzultáció</li>
+      </ul>
+    </section>
+
+    <section id="portfoli" class="card">
+      <h2>Portfólió / Eredmények</h2>
+      <p>Korábbi ügyfelek eredményei, versenyeredmények és előtte-utána képek itt jeleníthetők meg. (Kérésre feltöltöm.)</p>
+    </section>
+
+    <section id="ajanlat" class="card">
+      <h2>Ingyenes konzultáció</h2>
+      <p>Töltsd ki az alábbi űrlapot, és felveszem veled a kapcsolatot:</p>
+      <form action="mailto:info@sajatemail.hu" method="post" enctype="text/plain">
+        <label>Név<br><input type="text" name="Név" required></label><br>
+        <label>Telefon / Email<br><input type="text" name="Kapcsolat" required></label><br>
+        <label>Rövid igény<br><textarea name="Üzenet" rows="4"></textarea></label><br>
+        <button type="submit">Küldés</button>
+      </form>
+    </section>
+
+    <section id="kapcsolat" class="card">
+      <h2>Kapcsolat</h2>
+      <p>Email: <a href="mailto:info@sajatemail.hu">info@sajatemail.hu</a></p>
+      <p>Instagram: <a href="https://instagram.com/" target="_blank">@a_te_instagram</a></p>
+      <p>Telefon: +36 30 123 4567</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> József Nyircsák — Minden jog fenntartva.</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').innerText = new Date().getFullYear();
+  </script>
+</body>
+</html>
